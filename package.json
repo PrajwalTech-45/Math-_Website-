@@ -1,10 +1,9 @@
 {
   "name": "math-_website-",
   "version": "1.0.0",
-  "description": "this is my new repo yes bro",
+  "description": "it ",
   "main": "index.js",
   "scripts": {
-    "dev": "vite",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
