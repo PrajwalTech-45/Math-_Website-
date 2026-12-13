@@ -1,1 +1,1 @@
-console("Prajwal shivling jangale jay ho")
+console("Prajwal shivling jangale jay ho\\")
